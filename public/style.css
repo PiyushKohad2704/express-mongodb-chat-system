@@ -1,0 +1,28 @@
+body{
+    margin-left: 20px;
+}
+.chat{
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 16px;
+    display: inline-block;
+
+}
+.msg{
+    background-color: green;
+    color: white;
+    padding: 15px;
+    border-radius: 16px;
+}
+.edit{
+    background-color: lightseagreen;
+    border: 1px solid lightseagreen;
+    border-radius: 8px;
+    color: white;
+}
+.delete{
+    background-color: red;
+    border: 1px solid red;
+    border-radius: 8px;
+    color: white;
+}
