@@ -15,8 +15,9 @@ main().then(() => console.log('Connected to MongoDB'))
 .catch(err => console.log(err));
 
 async function main() {
-  await mongoose.connect('mongodb://localhost:27017/whatsapp')
-}   
+  const mongoURI = process.env.MONGODB_URI || 'mongodb://localhost:27017/whatsapp';
+  await mongoose.connect(mongoURI);
+}
 
 app.get("/", (req, res) => {
     res.redirect("/chats");
