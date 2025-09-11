@@ -62,7 +62,7 @@ app.put("/chats/:id", async(req,res) =>{
         id, {msg: newMsg}, 
         {runValidators: true, new: true}
     );
-    console.log(updatedChat);
+    // console.log(updatedChat);
     res.redirect("/chats");
 });
 
